@@ -1,0 +1,6 @@
+CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P v2)
+
+All physical hardware designs, schematics, PCB layouts, and physical
+signal-capture architectures in this repository are licensed under
+CERN-OHL-P v2 (https://cern.ch).
+Software and normative specs remain under Apache License 2.0 (see LICENSE).
