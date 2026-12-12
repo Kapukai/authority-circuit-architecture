@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.4-DRAFT",
+  "vectors": [
+    {
+      "vector_id": "TV-TETRA-001",
+      "consensus": "4/4",
+      "decision": "PROMOTE_TO_VERIFIED_DEFECT_BUCKET",
+      "quarantine": false
+    },
+    {
+      "vector_id": "TV-TETRA-002",
+      "consensus": "3/4",
+      "decision": "ROUTE_TO_KAPU_QUARANTINE",
+      "quarantine": true
+    },
+    {
+      "vector_id": "TV-ACA-003",
+      "redaction_complete": false,
+      "decision": "REJECT_AT_INTAKE_ACA_015",
+      "quarantine": true
+    },
+    {
+      "vector_id": "TV-KES-004",
+      "canary_missed": true,
+      "decision": "SUSPEND_ROUTING_WEIGHT",
+      "recalibrate": true
+    }
+  ]
+}
